@@ -7,8 +7,8 @@ import time
 model = YOLO('best.pt') 
 
 # 2. Telegram Settings (Replace with your actual data)
-TOKEN = "8464717102:AAHw6rMh13HhT0Tz03Xq3_2Nl6Q2M3d8_aM"
-CHAT_ID = "8233439617"
+TOKEN = "Telegram_bot_token"
+CHAT_ID = "123456789"
 last_alert_time = 0
 
 def send_alert(frame):
